@@ -1,5 +1,5 @@
-word=input("enter the world")
+word=input("enter the word")
 if word==word[::-1]:
-   print("is palindrome")
+   print(" The string is palindrome")
 else:
-   print("Not Palindrome")
+   print(" The string is not Not Palindrome")
