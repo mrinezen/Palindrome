@@ -1,3 +1,0 @@
-word="madam"
-if word==word[::-1]:
-	print("Is palindrome")
